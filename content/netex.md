@@ -17,7 +17,7 @@ La documentation de NeTEx se décompose en six parties :
 
 En complément des documents de spécification technique, NeTEx fournit également un schéma W3C XML (XSD) qui peut être utilisé directement par les logiciels produisant, validant et utilisant les données de transport structurées en NeTEx. Ce schéma est disponible sur [l'espace de travail Github](https://github.com/TransmodelEcosystem/NeTEx) du projet, géré par le CEN.
 
-NeTEx, comme [SIRI](/a-placer/siri/) et [OpRa](/a-placer/opra/), est un format d'échange qui repose sur **[Transmodel](/a-placer/transmodel/)**, un modèle conceptuel de données qui a pour objectif de définir une syntaxe et un vocabulaire communs pour l'échange de données structurées de transport public.
+NeTEx, comme [SIRI](/normes/siri/) et [OpRa](/normes/opra/), est un format d'échange qui repose sur **[Transmodel](/normes/transmodel/)**, un modèle conceptuel de données qui a pour objectif de définir une syntaxe et un vocabulaire communs pour l'échange de données structurées de transport public.
 
 ## Profil français
 
@@ -25,12 +25,12 @@ En France, le profil de NeTEx présenté sur ce site indique comment utiliser le
 
 > La version actuellement en vigueur du profil est la 2.4, publiée le 6 mars 2026.
 > 
-> [Consulter le profil français de NeTEx](/a-placer/netex-fr-2.4/)
+> [Consulter le profil français de NeTEx](/profils/netex-fr/v2.4.0/)
 
 Vous pouvez également consulter :
 
-- la [version 2.3 du profil](/a-placer/netex-fr-2.3/), publiée en décembre 2024
-- le brouillon de la [future version du profil](/a-placer/netex-fr-next/)
+- la [version 2.3 du profil](/profils/netex-fr/v2.3/), publiée en décembre 2024
+- le brouillon de la [future version du profil](/profils/netex-fr/v2.5-wip/)
 
 ## Ressources additionnelles
 

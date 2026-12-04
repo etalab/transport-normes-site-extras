@@ -12,7 +12,7 @@ Ce document a été validé et publié le 27 juillet 2023.
 
 Le profil France est un sous-ensemble de la norme SIRI et ne possède pas de schéma XML (XSD) dédié. Pour toute validation de fichiers, se référer à la [XSD de SIRI dans sa version v2.1 disponible sur GitHub](https://github.com/TransmodelEcosystem/SIRI/tree/v2.1).
 
-Remarque : Ce document étant un profil d’échange de SIRI, il ne se substitue en aucun cas à SIRI, et un [minimum de connaissance de SIRI](/a-placer/siri/) sera nécessaire à sa bonne compréhension.
+Remarque : Ce document étant un profil d’échange de SIRI, il ne se substitue en aucun cas à SIRI, et un [minimum de connaissance de SIRI](/normes/siri/) sera nécessaire à sa bonne compréhension.
 
 ## Sections du profil
 
