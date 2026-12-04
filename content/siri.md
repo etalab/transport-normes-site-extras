@@ -18,7 +18,7 @@ La spécification de SIRI se décompose en sept parties :
 
 En complément des documents de spécification technique, SIRI fournit également un schéma W3C XML (XSD) qui peut être utilisé directement par les logiciels produisant, validant et utilisant les données. Ce schéma est disponible sur [l'espace de travail Github](https://github.com/TransmodelEcosystem/SIRI) du projet, géré par le CEN.
 
-SIRI, comme [NeTEx](/a-placer/netex/) et [OpRa](/a-placer/opra/), est un format qui repose sur **[Transmodel](/a-placer/transmodel/)**, un modèle conceptuel de données qui a pour objectif de définir un vocabulaire commun pour l'échange de données structurées de transport public.
+SIRI, comme [NeTEx](/profils/netex-fr/) et [OpRa](/profils/opra-fr/), est un format qui repose sur **[Transmodel](/transmodel/)**, un modèle conceptuel de données qui a pour objectif de définir un vocabulaire commun pour l'échange de données structurées de transport public.
 
 ## Profil français
 
@@ -26,12 +26,12 @@ En France, le profil français de SIRI présenté sur ce site indique comment ut
 
 > La version actuellement en vigueur du profil est la version 1.8, publiée le 16 mars 2026.
 > 
-> [Consulter le profil français de SIRI](/a-placer/siri-fr-1.8/)
+> [Consulter le profil français de SIRI](/profils/siri-fr/v1.8/)
 
 Vous pouvez également consulter :
 
-- la [version 1.7 du profil](/a-placer/siri-fr-1.7/), publiée en avril 2024
-- le brouillon de la [future version du profil](/a-placer/siri-fr-next/)
+- la [version 1.7 du profil](/profils/siri-fr/v1.7/), publiée en avril 2024
+- le brouillon de la [future version du profil](/profils/siri-fr/v2.0-wip/)
 
 ## Questions fréquentes
 
@@ -60,7 +60,7 @@ GTFS-RT est également un standard pour publier des informations de transport en
 
 GTFS-RT est une extension de GTFS et privilégie un modèle simple, utilisé pour la diffusion d’informations aux voyageurs.
 
-SIRI est une norme européenne fondée sur [Transmodel](/a-placer/transmodel/), qui s’inscrit dans le cadre des standards européens de référence pour la mise à disposition des données de mobilité, notamment au titre du [règlement européen MMTIS et de sa mise en œuvre en France par la LOM](/cadre-reglementaire/).
+SIRI est une norme européenne fondée sur [Transmodel](/transmodel/), qui s’inscrit dans le cadre des standards européens de référence pour la mise à disposition des données de mobilité, notamment au titre du [règlement européen MMTIS et de sa mise en œuvre en France par la LOM](/cadre-reglementaire/).
 
 SIRI propose un modèle plus détaillé et un ensemble plus large de services, notamment pour les horaires en temps réel, le suivi des véhicules, les perturbations, les équipements et les correspondances.
 
