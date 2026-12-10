@@ -4,7 +4,7 @@ layout: "miscellaneous"
 summary: "comprendre NeTEx"
 ---
 
-**NeTEx** (<span lang="en">Network Timetable Exchange</span>) est un format d'échange permettant de décrire les données théoriques (planifiées) d'une offre de transport public. C'est une norme volontaire, publiée par le CEN (Comité européen de normalisation) sous la référence [NeTEx CEN/TS 16614](https://netex-cen.eu/).
+**NeTEx** (<span lang="en">Network Timetable Exchange</span>) est un format d'échange permettant de décrire les données théoriques (planifiées) d'une offre de transport public. C'est une norme publiée par le CEN (Comité européen de normalisation) sous la référence [NeTEx CEN/TS 16614](https://netex-cen.eu/).
 
 La documentation de NeTEx se décompose en six parties :
 
@@ -93,7 +93,7 @@ Tout jeu de données en NeTEx se doit d'être conforme à la XSD de la norme. La
 <details>
 <summary>Suis-je obligé(e) d'utiliser NeTEx ?</summary>
 
-En savoir plus sur [le cadre réglementaire](/cadre-reglementaire/) entourant la publication des jeux de données de mobilité.
+NeTEx est pour le moment une norme volontaire. En savoir plus sur [le cadre réglementaire](/cadre-reglementaire/) entourant la publication des jeux de données de mobilité.
 
 </details>
 <details>

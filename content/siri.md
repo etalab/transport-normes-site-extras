@@ -4,7 +4,7 @@ layout: "miscellaneous"
 summary: "comprendre SIRI"
 ---
 
-**SIRI** (<span lang="en">Service Interface for Real time Information</span>) est un format d'échange permettant de décrire les données dynamiques et temps réel d'une offre de transport public. C'est une norme volontaire, publiée par le CEN (Comité européen de normalisation) sous la référence [SIRI EN CEN/TS 15531](https://transmodel-cen.eu/index.php/siri/).
+**SIRI** (<span lang="en">Service Interface for Real time Information</span>) est un format d'échange permettant de décrire les données dynamiques et temps réel d'une offre de transport public. C'est une norme publiée par le CEN (Comité européen de normalisation) sous la référence [SIRI EN CEN/TS 15531](https://transmodel-cen.eu/index.php/siri/).
 
 La documentation de SIRI se décompose en sept parties :
 
@@ -68,7 +68,7 @@ SIRI propose un modèle plus détaillé et un ensemble plus large de services, n
 <details>
 <summary>Suis-je obligé(e) d'utiliser SIRI ?</summary>
 
-En savoir plus sur [le cadre réglementaire](/cadre-reglementaire/) entourant la publication des jeux de données de mobilité.
+SIRI est pour le moment une norme volontaire. En savoir plus sur [le cadre réglementaire](/cadre-reglementaire/) entourant la publication des jeux de données de mobilité.
 
 </details>
 <details>
