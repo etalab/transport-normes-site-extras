@@ -4,24 +4,24 @@ layout: "miscellaneous"
 summary: "comprendre NeTEx"
 ---
 
-**NeTEx** (<span lang="en">Network Timetable Exchange</span>) est un format d'échange permettant de décrire les données théoriques planifiées d'une offre de transport public. C'est une norme, publiée par le CEN (comité européen de normalisation) sous la référence [NeTEx CEN/TS 16614](https://transmodel-cen.eu/index.php/netex/).
+**NeTEx** (<span lang="en">Network Timetable Exchange</span>) est un format d'échange permettant de décrire les données théoriques (planifiées) d'une offre de transport public. C'est une norme volontaire, publiée par le CEN (Comité européen de normalisation) sous la référence [NeTEx CEN/TS 16614](https://netex-cen.eu/).
 
-La spécification de NeTEx se décompose en six parties :
+La documentation de NeTEx se décompose en six parties :
 
-- Partie 1 : topologie des réseaux (les réseaux, les lignes, les parcours commerciaux les missions commerciales, les arrêts et lieux d’arrêts, les correspondances et les éléments géographiques en se limitant au strict minimum pour l’information voyageur) - référence CEN/TS 16614-1:2014
-- Partie 2 : horaires théoriques (les courses commerciales, les heures de passage graphiquées, les jours types associés ainsi que les versions des horaires) - référence CEN/TS 16614-2:2014
-- Partie 3 : information tarifaire (uniquement à vocation d’information voyageur) - référence CEN/TS 16614-3:2015
-- Partie 4 : profil européen pour l’information voyageur (EPIP) - référence CEN/TS 16614-4:2017
-- Partie 5 : nouveaux modes (les véhicules partagés en libre service, les courses partagées, etc.) - référence CEN/TS 16614-5:2021
-- Partie 6 : profil européen pour l’information voyageur en lien avec l’accessibilité (EPIAP) - CEN/TS 16614-6:2024
+- Partie 1 : topologie des réseaux (les réseaux, les lignes, les parcours commerciaux les missions commerciales, les arrêts et lieux d’arrêts, les correspondances et les éléments géographiques en se limitant au strict minimum pour l’information voyageur) - référence CEN/TS 16614-1
+- Partie 2 : horaires théoriques (les courses commerciales, les heures de passage graphiquées, les jours types associés ainsi que les versions des horaires) - référence CEN/TS 16614-2
+- Partie 3 : information tarifaire (uniquement à vocation d’information voyageur) - référence CEN/TS 16614-3
+- Partie 4 : profil européen pour l’information voyageur (EPIP) - référence CEN/TS 16614-4
+- Partie 5 : nouveaux modes (les véhicules partagés en libre service, les courses partagées, etc.) - référence CEN/TS 16614-5
+- Partie 6 : profil européen pour l’information voyageur en lien avec l’accessibilité (EPIAP) - CEN/TS 16614-6
 
-En complément des documents de spécification technique, NeTEx fournit également un schéma W3C XML (XSD) qui peut être utilisé directement par les logiciels produisant, validant et utilisant les données. Ce schéma est disponible sur [l'espace de travail Github](https://github.com/TransmodelEcosystem/NeTEx) du projet, géré par le CEN.
+En complément des documents de spécification technique, NeTEx fournit également un schéma W3C XML (XSD) qui peut être utilisé directement par les logiciels produisant, validant et utilisant les données de transport structurées en NeTEx. Ce schéma est disponible sur [l'espace de travail Github](https://github.com/TransmodelEcosystem/NeTEx) du projet, géré par le CEN.
 
-NeTEx, comme [SIRI](/a-placer/siri/) et [OpRa](/a-placer/opra/), est un format qui repose sur **[Transmodel](/a-placer/transmodel/)**, un modèle conceptuel de données qui a pour objectif de définir un vocabulaire commun pour l'échange de données structurées de transport public.
+NeTEx, comme [SIRI](/a-placer/siri/) et [OpRa](/a-placer/opra/), est un format d'échange qui repose sur **[Transmodel](/a-placer/transmodel/)**, un modèle conceptuel de données qui a pour objectif de définir un vocabulaire et une syntaxe communes pour l'échange de données structurées de transport public.
 
 ## Profil français
 
-En France, le profil français de NeTEx présenté sur ce site indique comment utiliser le format NeTEx pour publier les données de transport conformes à la [réglementation en vigueur](/cadre-reglementaire/). Il propose notamment des traductions en français des concepts de la norme européenne, ainsi qu'une implémentation des besoins métiers nationaux.
+En France, le profil de NeTEx présenté sur ce site indique comment utiliser le format NeTEx pour publier les données de transport conformes à la [réglementation en vigueur](/cadre-reglementaire/). Il propose notamment des traductions en français des concepts de la norme européenne, ainsi qu'une implémentation des besoins métiers nationaux.
 
 > La version actuellement en vigueur du profil est la 2.4, publiée le 6 mars 2026.
 > 
@@ -75,9 +75,9 @@ NeTEx a un périmètre d'application plus large que GTFS. Par exemple, NeTEx pro
 
 Voici quelques autres différences :
 
-- GTFS a été conçu en premier lieu pour l'information voyageur (bien que d'autres applications soient possibles). NeTEx traite aussi l’ensemble des concepts nécessaires en entrée et sortie des systèmes de planification de l’offre (graphiquage, etc.) et des SAE (Systèmes d’Aide à l’Exploitation)
-- GTFS est centré sur le transport en commun. NeTEx adresse en complément les véhicules partagés, les équipements en gare, les parkings, les points d'intérêt, etc
-- GTFS utilise un format CSV là où NeTEx s'appuie sur un format XML
+- GTFS a été conçu en premier lieu pour les calculs d'itinéraire (bien que d'autres applications soient possibles). NeTEx traite aussi l’ensemble des concepts nécessaires en entrée et sortie des systèmes de planification de l’offre (graphiquage, etc.) et des SAE (Systèmes d’Aide à l’Exploitation),
+- GTFS est centré sur le transport en commun. NeTEx adresse en complément les véhicules partagés, les équipements en gare, les parkings, les points d'intérêt, etc.,
+- GTFS utilise un format CSV là où NeTEx s'appuie sur un format XML.
 
 GTFS n'est pas basé sur le modèle conceptuel de Transmodel, bien qu'il soit possible de réaliser des correspondances entre la plupart des concepts et attributs, et donc des conversions.
 
@@ -87,7 +87,7 @@ GTFS n'est pas basé sur le modèle conceptuel de Transmodel, bien qu'il soit po
 
 Le Point d'Accès National met à disposition divers [outils de validation](https://transport.data.gouv.fr/validation) dont un validateur NeTEx.
 
-Il est également recommandé de valider les fichiers en utilisant la XSD de NeTEx pour s'assurer de la conformité du format (mais il n'existe cependant pas de XSD couvrant les spécificités métier du profil français).
+Tout jeu de données en NeTEx se doit d'être conforme à la XSD de la norme. La plupart des outils d'édition de XML proposent des validations de conformité au regard de la XSD. À noter qu'il n'existe cependant pas de XSD couvrant les spécificités métier du profil français.
 
 </details>
 <details>

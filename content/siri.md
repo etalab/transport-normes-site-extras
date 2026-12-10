@@ -4,25 +4,25 @@ layout: "miscellaneous"
 summary: "comprendre SIRI"
 ---
 
-**SIRI** (<span lang="en">Service Interface for Real time Information</span>) est un format d'échange permettant de décrire les données dynamiques et temps réel d'une offre de transport public. C'est une norme, publiée par le CEN (comité européen de normalisation) sous la référence [SIRI EN CEN/TS 15531](https://transmodel-cen.eu/index.php/siri/).
+**SIRI** (<span lang="en">Service Interface for Real time Information</span>) est un format d'échange permettant de décrire les données dynamiques et temps réel d'une offre de transport public. C'est une norme volontaire, publiée par le CEN (Comité européen de normalisation) sous la référence [SIRI EN CEN/TS 15531](https://transmodel-cen.eu/index.php/siri/).
 
-La spécification de SIRI se décompose en sept parties :
+La documentation de SIRI se décompose en sept parties :
 
-- Partie 1 : *<span lang="en">Context and framework</span>* (EN 15531-1:2015)
-- Partie 2 : *<span lang="en">Communications infrastructure</span>* (EN 15531-2:2015)
-- Partie 3 : *<span lang="en">Functional service interfaces</span>* (EN 15531-3:2015)
-- Partie 4 : *<span lang="en">Functional service interfaces - Facility Management</span>* (CEN/TS 15531-4:2011)
-- Partie 5 : *<span lang="en">Functional service interfaces - Situation Exchange</span>* (CEN/TS 15531-5:2016)
-- Partie 6 : *<span lang="en">Functional Service Interfaces: Control Actions</span>* (CEN/TS 15531-6:2024)
-- Partie 7 : *<span lang="en">European Real Time Passenger SIRI Information Profile</span>* (CEN/TS 15531-7:2024)
+- Partie 1 : *<span lang="en">Context and framework</span>* (EN 15531-1)
+- Partie 2 : *<span lang="en">Communications infrastructure</span>* (EN 15531-25)
+- Partie 3 : *<span lang="en">Functional service interfaces</span>* (EN 15531-3)
+- Partie 4 : *<span lang="en">Functional service interfaces - Facility Management</span>* (CEN/TS 15531-4)
+- Partie 5 : *<span lang="en">Functional service interfaces - Situation Exchange</span>* (CEN/TS 15531-5)
+- Partie 6 : *<span lang="en">Functional Service Interfaces: Control Actions</span>* (CEN/TS 15531-6)
+- Partie 7 : *<span lang="en">European Real Time Passenger SIRI Information Profile</span>* (CEN/TS 15531-7)
 
-En complément des documents de spécification technique, SIRI fournit également un schéma W3C XML (XSD) qui peut être utilisé directement par les logiciels produisant, validant et utilisant les données. Ce schéma est disponible sur [l'espace de travail Github](https://github.com/TransmodelEcosystem/SIRI) du projet, géré par le CEN.
+En complément des documents de spécification technique, SIRI fournit également un schéma W3C XML (XSD) qui peut être utilisé directement par les logiciels produisant, validant et utilisant les données structurées en SIRI. Ce schéma est disponible sur [l'espace de travail Github](https://github.com/TransmodelEcosystem/SIRI) du projet, géré par le CEN.
 
-SIRI, comme [NeTEx](/a-placer/netex/) et [OpRa](/a-placer/opra/), est un format qui repose sur **[Transmodel](/a-placer/transmodel/)**, un modèle conceptuel de données qui a pour objectif de définir un vocabulaire commun pour l'échange de données structurées de transport public.
+SIRI, comme [NeTEx](/a-placer/netex/) et [OpRa](/a-placer/opra/), est un format qui repose sur **[Transmodel](/a-placer/transmodel/)**, un modèle conceptuel de données qui a pour objectif de définir un vocabulaire et une syntaxe communes pour l'échange de données structurées de transport public.
 
 ## Profil français
 
-En France, le profil français de SIRI présenté sur ce site indique comment utiliser le format SIRI pour publier les données de transport conformes à la [réglementation en vigueur](/cadre-reglementaire/). Il propose notamment une implémentation des besoins métiers nationaux.
+En France, le profil de SIRI présenté sur ce site indique comment utiliser le format SIRI pour publier les données de transport conformes à la [réglementation en vigueur](/cadre-reglementaire/). Il propose notamment une implémentation des besoins métiers nationaux.
 
 > La version actuellement en vigueur du profil est la version 1.8, publiée le 16 mars 2026.
 > 
@@ -58,11 +58,11 @@ SIRI peut être notamment utilisé pour :
 
 GTFS-RT est également un standard pour publier des informations de transport en temps réel.
 
-GTFS-RT est une extension de GTFS et privilégie un modèle simple, utilisé pour la diffusion d’informations aux voyageurs.
+GTFS-RT est une extension de GTFS et privilégie un modèle simple, utilisé pour la diffusion d’information aux voyageurs.
 
 SIRI est une norme européenne fondée sur [Transmodel](/a-placer/transmodel/), qui s’inscrit dans le cadre des standards européens de référence pour la mise à disposition des données de mobilité, notamment au titre du [règlement européen MMTIS et de sa mise en œuvre en France par la LOM](/cadre-reglementaire/).
 
-SIRI propose un modèle plus détaillé et un ensemble plus large de services, notamment pour les horaires en temps réel, le suivi des véhicules, les perturbations, les équipements et les correspondances.
+SIRI propose un modèle plus détaillé et un ensemble plus large de services, notamment pour les horaires en temps réel, le suivi des véhicules, les perturbations, les équipements et les correspondances. SIRI couvre également les besoins d'échanges opérationels notamment dans le cadre de l'exploitation de l'offre ou la gestion des flottes.
 
 </details>
 <details>

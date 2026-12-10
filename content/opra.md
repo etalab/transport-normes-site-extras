@@ -4,11 +4,11 @@ layout: "miscellaneous"
 summary: "comprendre OpRa"
 ---
 
-**OpRa** (<span lang="en">Operating raw data</span>) est un format d'échange permettant de décrire les données opérationnelles historisées et statistiques d'une offre de transport public. C'est une norme, publiée par le CEN (comité européen de normalisation) sous la référence [CEN/TS 17370](https://transmodel-cen.eu/index.php/opra/).
+**OpRa** (<span lang="en">Operating raw data</span>) est un format d'échange permettant de décrire les données opérationnelles historisées et statistiques d'une offre de transport public. C'est une norme volontaire, publiée par le CEN (Comité européen de normalisation) sous la référence [CEN/TS 17370](https://transmodel-cen.eu/index.php/opra/).
 
 En complément des documents de spécification technique, OpRa fournit également un schéma W3C XML (XSD) qui peut être utilisé directement par les logiciels produisant, validant et utilisant les données. Ce schéma est disponible sur [l'espace de travail Github](https://github.com/TransmodelEcosystem/OpRa) du projet, géré par le CEN.
 
-OpRa, comme [SIRI](/a-placer/siri/) et [NeTEx](/a-placer/netex/), est un format qui repose sur **[Transmodel](/a-placer/transmodel/)**, un modèle conceptuel de données qui a pour objectif de définir un vocabulaire commun pour l'échange de données structurées de transport public.
+OpRa, comme [SIRI](/a-placer/siri/) et [NeTEx](/a-placer/netex/), est un format qui repose sur **[Transmodel](/a-placer/transmodel/)**, un modèle conceptuel de données qui a pour objectif de définir un vocabulaire et une syntaxe communes pour l'échange de données structurées de transport public.
 
 ## Profil français
 

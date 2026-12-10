@@ -6,7 +6,7 @@ summary: "la version 1.8 du profil FR de SIRI"
 
 Le présent document présente le profil France de SIRI dans sa version 1.8.
 
-Ce document est le fruit de la collaboration entre les différents partenaires des autorités organisatrices de transports, opérateurs, industriels et développeurs de solutions et de systèmes informatiques ayant pour objet l’aide à l’exploitation du transport public et l’information des voyageurs, rassemblé au sein du [GT7](/gouvernance/).
+Ce document est le fruit des travaux du GT7 et du consensus trouvé entre ses différents membres. Pour plus de détails, voir la section [Gouvernance](/gouvernance/).
 
 Ce document a été validé et publié comme suit :
 

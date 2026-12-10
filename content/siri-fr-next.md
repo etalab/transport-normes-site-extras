@@ -4,9 +4,9 @@ layout: "miscellaneous"
 summary: "la future version 2.0 du profil FR de SIRI"
 ---
 
-Le présent document présente la prochaine version du profil France de NeTEx (future version 2.0).
+Le présent document présente la prochaine version du profil France de SIRI (future version 2.0).
 
-Ce document est le fruit de la collaboration entre les différents partenaires des autorités organisatrices de transports, opérateurs, industriels et développeurs de solutions et de systèmes informatiques ayant pour objet l’aide à l’exploitation du transport public et l’information des voyageurs, rassemblé au sein du [GT7](/gouvernance/).
+Ce document est le fruit des travaux du GT7 et du consensus trouvé entre ses différents membres. Pour plus de détails, voir la section [Gouvernance](/gouvernance/).
 
 Ce document est encore en travaux et n'a pas encore été validé et officiellement publié.
 
