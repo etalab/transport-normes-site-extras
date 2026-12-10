@@ -6,7 +6,7 @@ summary: "Comprendre Transmodel"
 
 **Transmodel** est un modèle conceptuel de données pour l'échange de données structurées de transport public.
 
-Transmodel définit les concepts et structures de données utiles pour décrire les composants des systèmes d’information de mobilité en utilisant un vocabulaire et une syntaxe communes. Actuellement, la version en vigeur de Transmodel est la 6.2.
+Transmodel définit les concepts et structures de données utiles pour décrire les composants des systèmes d’information de mobilité en utilisant une syntaxe et un vocabulaire communs. Actuellement, la version en vigeur de Transmodel est la 6.2.
 
 Transmodel est conçu pour la multimodalité : il couvre à la fois les modes d’exploitation classiques comme les services réguliers de transport en commun et les services de transport à la demande, mais aussi les modes alternatifs comme le covoiturage, les vélos en libre service ou même les taxis.
 
