@@ -16,7 +16,7 @@ Ce document a été validé et publié comme suit :
 
 Le profil France est un sous-ensemble de la norme NeTEx et ne possède pas de schéma XML (XSD) dédié. Pour toute validation de fichiers, se référer à la [XSD de NeTEx dans sa version v1.3.2 disponible sur GitHub](https://github.com/NeTEx-CEN/NeTEx/releases/tag/v1.3.2).
 
-Remarque : Ce document étant un profil d’échange de NeTEx, il ne se substitue en aucun cas à NeTEx, et un [minimum de connaissance de NeTEx](/a-placer/netex/) sera nécessaire à sa bonne compréhension.
+Remarque : Ce document étant un profil d’échange de NeTEx, il ne se substitue en aucun cas à NeTEx, et un [minimum de connaissance de NeTEx](/normes/netex/) sera nécessaire à sa bonne compréhension.
 
 ## Sections du profil
 
