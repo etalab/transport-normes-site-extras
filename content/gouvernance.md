@@ -37,6 +37,4 @@ Poser une question sur les espaces de travail sur Github :
 
 Rejoindre [l'espace de discussion du GT7 sur Slack](https://join.slack.com/t/gt7-netex-siri-fr/shared_invite/zt-4c4ach4aq-42~oBDoDrnvAvk_lfyw8SQ)
 
-Contacter Tu-Tho Thai, l'animatrice du GT7 :
-
-[![photo de Tu-Tho Thai](https://github.com/etalab/netex-france-formation/raw/refs/heads/main/livebooks/1_intro/files/tutho.png)](mailto:tutho@ttandj.com)
+[Contacter le GT7](mailto:ent3.dmr.dgitm@developpement-durable.gouv.fr)
