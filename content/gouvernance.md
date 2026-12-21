@@ -9,6 +9,9 @@ Les normes présentées sur ce site reposent sur [Transmodel](/normes/transmodel
 - [NeTEx](/normes/netex/) pour les données planifiées
 - [SIRI](/normes/siri/) pour les données temps réel
 - [OpRa](/normes/opra/) pour les données opérationnelles réalisées
+- et d'autres, comme par exemple OJP, l'API pour calculateurs d'itinéraires
+
+![schéma présentant les normes de l'écosystème Transmodel et leurs périmètres applicatifs respectifs. On retrouve notamment NeTEx, avant le voyage, SIRI pendant le voyage et OpRa après le voyage](img/transmodel_ecosystem.png)
 
 En France, les travaux sur ces normes sont portés par **GT7**.
 
@@ -36,7 +39,7 @@ du pays lors des votes formels [ajouter lien vers les règles].
 
 Les normes de l'écosystème Transmodel sont définies au sein du groupe de travail dédié au Transport public au sein du Comité technique dédié au Transport routier (CEN TC278 WG3). En France, la CN03 est le groupe miroir du WG3. Historiquement, la dénomination CN03 prend sa source dans le numéro du WG3.
 
-![organigramme détaillant les groupes de travail CEN/TC278 : WG1, télépéage, piloté par la France, WG3, Transport Public Transmodel, piloté par la France, WG4, Information trafic et voyageurs, piloté par la France, etc](groupes_travail_CEN.png)
+![organigramme détaillant les groupes de travail CEN/TC278 : WG1, télépéage, piloté par la France, WG3, Transport Public Transmodel, piloté par la France, WG4, Information trafic et voyageurs, piloté par la France, etc](img/groupes_travail_CEN.png)
 
 Le WG3, dont le pilotage est assuré par la France, comprend lui-même plusieurs sous-groupes de travail, dont :
 
@@ -48,7 +51,7 @@ Le WG3, dont le pilotage est assuré par la France, comprend lui-même plusieurs
 
 Le WG3, ainsi que les sous-groupes SG4 et SG9, sont pilotés par la France, avec le soutien de la DGITM.
 
-![organigramme détaillant les sous-groupes CEN/TC278/WG3](sous_groupes_wg3_CEN.png)
+![organigramme détaillant les sous-groupes CEN/TC278/WG3](img/sous_groupes_wg3_CEN.png)
 
 ## Comment faire évoluer NeTEx, SIRI ou leurs profils français ?
 
@@ -58,6 +61,8 @@ S'il s'agit d'une évolution dans le profil, elle sera traitée directement par 
 
 S'il s'agit d'une évolution sur la norme NeTEx ou SIRI, le GT7 se chargera de faire remonter ce besoin au groupe de travail dédié du CEN, et d'en discuter l'implémentation fonctionnelle et technique avec les autres experts européens volontaires. Puis l'évolution sera soumise au vote des membres du CEN, et le cas échéant, implémentée dans la norme.
 Le GT7 sera alors en charge de prendre en compte cette évolution dans une version ultérieure du profil.
+
+![diagramme présentant le processus pour faire évoluer une norme de l'écosystème Transmodel : demande de changement, propositions en asynchrone sur Github, discussions formelles en plénière jusqu'à consensus, implémentation technique, revie par les experts du CEN, validation par les responsables techniques du sous-groupe et mise à jour de la documentation](img/process_maintenance_CEN.png)
 
 ## Rejoindre le GT7
 
