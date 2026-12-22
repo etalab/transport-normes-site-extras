@@ -12,7 +12,7 @@ La documentation de NeTEx se décompose en six parties :
 - Partie 2 : horaires théoriques (les courses commerciales, les heures de passage graphiquées, les jours types associés ainsi que les versions des horaires) - référence CEN/TS 16614-2
 - Partie 3 : information tarifaire (uniquement à vocation d’information voyageur) - référence CEN/TS 16614-3
 - Partie 4 : profil européen pour l’information voyageur (EPIP) - référence CEN/TS 16614-4
-- Partie 5 : nouveaux modes (les véhicules partagés en libre service, les courses partagées, etc.) - référence CEN/TS 16614-5
+- Partie 5 : modes alternatifs d'opération (les véhicules partagés en libre service, les courses partagées, etc.) - référence CEN/TS 16614-5
 - Partie 6 : profil européen pour l’information voyageur en lien avec l’accessibilité (EPIAP) - CEN/TS 16614-6
 
 En complément des documents de spécification technique, NeTEx fournit également un schéma W3C XML (XSD) qui peut être utilisé directement par les logiciels produisant, validant et utilisant les données de transport structurées en NeTEx. Ce schéma est disponible sur [l'espace de travail Github](https://github.com/TransmodelEcosystem/NeTEx) du projet, géré par le CEN.
